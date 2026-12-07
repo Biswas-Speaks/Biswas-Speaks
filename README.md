@@ -1,7 +1,8 @@
 
 <div align="center">
-
-<img src="assets/header.svg" alt="Biswajit Shial: Design the network. Build the intelligence." width="100%" />
+<a href="https://portfolio.biswa.io">
+  <img src="assets/header.svg" alt="Biswajit Shial: Design the network. Build the intelligence." width="100%" />
+</a>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=7C3AED&center=true&vCenter=true&width=720&lines=Hi%2C+I'm+Biswas+%F0%9F%91%8B;Solutions+Engineer+%40+Oasys+Tech+Solutions;Smart+City+%C2%B7+ICCC+%C2%B7+CCTV+%C2%B7+Networks;I+build+project-specific+apps+in+days;Claude+Certified+Architect+%26+Developer" alt="Typing animation" />
