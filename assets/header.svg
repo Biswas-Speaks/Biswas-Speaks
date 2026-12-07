@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470" role="img" aria-label="Biswajit Shial. Design the network. Build the intelligence.">
+  <defs>
+    <linearGradient id="ink" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3b4fd8"/><stop offset="0.55" stop-color="#7c3aed"/><stop offset="1" stop-color="#ec4899"/>
+    </linearGradient>
+    <linearGradient id="av" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3b4fd8"/><stop offset="1" stop-color="#ec4899"/>
+    </linearGradient>
+    <radialGradient id="core" cx="0.35" cy="0.3" r="0.9">
+      <stop offset="0" stop-color="#a5b4ff"/><stop offset="1" stop-color="#7c3aed"/>
+    </radialGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="38"/></filter>
+    <clipPath id="card"><rect width="1200" height="470" rx="28"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="470" fill="#fffaf2"/>
+    <!-- soft colour blobs -->
+    <g filter="url(#blur)" opacity="0.75">
+      <circle cx="1040" cy="90" r="120" fill="#ffd3e2"><animate attributeName="cy" values="90;130;90" dur="9s" repeatCount="indefinite"/></circle>
+      <circle cx="940" cy="330" r="130" fill="#cfe0ff"><animate attributeName="cx" values="940;990;940" dur="11s" repeatCount="indefinite"/></circle>
+      <circle cx="120" cy="420" r="120" fill="#ffe9b3"><animate attributeName="cy" values="420;380;420" dur="10s" repeatCount="indefinite"/></circle>
+      <circle cx="560" cy="40" r="90" fill="#e3d8ff"><animate attributeName="cx" values="560;620;560" dur="12s" repeatCount="indefinite"/></circle>
+    </g>
+
+    <!-- top bar -->
+    <circle cx="68" cy="52" r="21" fill="url(#av)"/>
+    <text x="68" y="58" text-anchor="middle" font-family="'Space Grotesk','Inter','Segoe UI',Arial,sans-serif" font-size="16" font-weight="700" fill="#fff">BS</text>
+    <text x="100" y="58" font-family="'Space Grotesk','Inter','Segoe UI',Arial,sans-serif" font-size="20" font-weight="700" fill="#1f2340">Biswas</text>
+
+    <g font-family="'Inter','Segoe UI',Arial,sans-serif" font-size="16" font-weight="600" fill="#5b5f7a">
+      <text x="470" y="58" fill="#1f2340">Home</text>
+      <rect x="470" y="66" width="38" height="3" rx="1.5" fill="url(#ink)"/>
+      <text x="560" y="58">Work</text>
+      <text x="640" y="58">Journey</text>
+      <text x="735" y="58">Contact</text>
+    </g>
+
+    <rect x="960" y="31" width="176" height="42" rx="21" fill="#ffffff" stroke="#e7dfd0"/>
+    <circle cx="987" cy="52" r="6" fill="#22c55e"/>
+    <circle cx="987" cy="52" r="6" fill="#22c55e" opacity="0.5"><animate attributeName="r" values="6;14;6" dur="2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.5;0;0.5" dur="2s" repeatCount="indefinite"/></circle>
+    <text x="1004" y="58" font-family="'Inter','Segoe UI',Arial,sans-serif" font-size="15" font-weight="700" fill="#1f2340">Open to work</text>
+
+    <!-- eyebrow -->
+    <path d="M78 128 L82 139 L93 143 L82 147 L78 158 L74 147 L63 143 L74 139 Z" fill="#7c3aed">
+      <animateTransform attributeName="transform" type="rotate" values="0 78 143;360 78 143" dur="8s" repeatCount="indefinite"/>
+    </path>
+    <text x="104" y="149" font-family="'Inter','Segoe UI',Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="3.5" fill="#7c3aed">INFRASTRUCTURE × AI</text>
+
+    <!-- headline -->
+    <text x="62" y="228" font-family="'Space Grotesk','Inter','Segoe UI',Arial,sans-serif" font-size="60" font-weight="800" fill="#1f2340" letter-spacing="-1.5">Design the network.</text>
+    <text x="62" y="298" font-family="'Space Grotesk','Inter','Segoe UI',Arial,sans-serif" font-size="60" font-weight="800" fill="url(#ink)" letter-spacing="-1.5">Build the intelligence.</text>
+    <text x="64" y="342" font-family="'Inter','Segoe UI',Arial,sans-serif" font-size="21" font-weight="500" fill="#5b5f7a">Pre-Sales Solutions Engineer · Smart City &amp; ICCC · GenAI builder</text>
+
+    <!-- network illustration -->
+    <g transform="translate(0,0)">
+      <g stroke="#8b93d9" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="3 9" fill="none">
+        <path d="M1010 215 L920 150"><animate attributeName="stroke-dashoffset" values="24;0" dur="1.6s" repeatCount="indefinite"/></path>
+        <path d="M1010 215 L1110 170"><animate attributeName="stroke-dashoffset" values="24;0" dur="1.8s" repeatCount="indefinite"/></path>
+        <path d="M1010 215 L930 295"><animate attributeName="stroke-dashoffset" values="24;0" dur="2s" repeatCount="indefinite"/></path>
+        <path d="M1010 215 L1100 285"><animate attributeName="stroke-dashoffset" values="24;0" dur="1.7s" repeatCount="indefinite"/></path>
+        <path d="M920 150 L1010 100 L1110 170" stroke="#c4c9f2"/>
+        <path d="M930 295 L1010 345 L1100 285" stroke="#c4c9f2"/>
+      </g>
+      <circle cx="1010" cy="215" r="44" fill="url(#core)"/>
+      <circle cx="1010" cy="215" r="44" fill="none" stroke="#7c3aed" stroke-width="2" opacity="0.4"><animate attributeName="r" values="44;66;44" dur="3s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.4;0;0.4" dur="3s" repeatCount="indefinite"/></circle>
+      <path d="M1010 195 L1015 210 L1030 215 L1015 220 L1010 235 L1005 220 L990 215 L1005 210 Z" fill="#fff"/>
+      <circle cx="920" cy="150" r="17" fill="#3b82f6"><animate attributeName="cy" values="150;143;150" dur="4s" repeatCount="indefinite"/></circle>
+      <circle cx="1110" cy="170" r="15" fill="#ec4899"><animate attributeName="cy" values="170;178;170" dur="5s" repeatCount="indefinite"/></circle>
+      <circle cx="930" cy="295" r="15" fill="#f59e0b"><animate attributeName="cy" values="295;288;295" dur="4.5s" repeatCount="indefinite"/></circle>
+      <circle cx="1100" cy="285" r="17" fill="#22c55e"><animate attributeName="cy" values="285;293;285" dur="5.5s" repeatCount="indefinite"/></circle>
+      <circle cx="1010" cy="100" r="10" fill="#a78bfa"/>
+      <circle cx="1010" cy="345" r="10" fill="#fb7185"/>
+    </g>
+
+    <!-- stats row -->
+    <line x1="62" y1="376" x2="1138" y2="376" stroke="#e7dfd0"/>
+    <g font-family="'Space Grotesk','Inter','Segoe UI',Arial,sans-serif">
+      <text x="62" y="420" font-size="34" font-weight="800" fill="#3b4fd8">2</text>
+      <text x="62" y="445" font-size="14" font-weight="600" fill="#5b5f7a" font-family="'Inter','Segoe UI',Arial,sans-serif">Claude certifications</text>
+      <text x="338" y="420" font-size="34" font-weight="800" fill="#7c3aed">223</text>
+      <text x="338" y="445" font-size="14" font-weight="600" fill="#5b5f7a" font-family="'Inter','Segoe UI',Arial,sans-serif">locations tracked in one app</text>
+      <text x="654" y="420" font-size="34" font-weight="800" fill="#ec4899">136</text>
+      <text x="654" y="445" font-size="14" font-weight="600" fill="#5b5f7a" font-family="'Inter','Segoe UI',Arial,sans-serif">survey sites mapped</text>
+      <text x="920" y="420" font-size="34" font-weight="800" fill="#f59e0b">Days</text>
+      <text x="920" y="445" font-size="14" font-weight="600" fill="#5b5f7a" font-family="'Inter','Segoe UI',Arial,sans-serif">not months, to ship an app</text>
+    </g>
+    <rect x="0.5" y="0.5" width="1199" height="469" rx="28" fill="none" stroke="#ece4d6"/>
+  </g>
+</svg>
